@@ -1,0 +1,16 @@
+{
+  "name": "Rapiyá Megaferia",
+  "short_name": "Rapiyá",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "IMG-20261229-WA0250.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
